@@ -8,7 +8,7 @@ Inder & Dinamic arcade cores for **MiSTer**. · Cores arcade de **Inder & Dinami
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="DETAILS.md"><b>After the War</b></a> · 1991</td>
+<td align="center" width="33%"><a href="DETAILS.md#games"><img src="docs/screens/afterwar.png" alt="After the War"></a><br><b>After the War</b> · 1991</td>
 <td align="center" width="33%"><a href="DETAILS.md#games"><img src="docs/screens/hamboy.png" alt="Hammer Boy"></a><br><b>Hammer Boy</b> · 1990</td>
 <td align="center" width="33%"><a href="DETAILS.md#games"><img src="docs/screens/megaphx.png" alt="Mega Phoenix"></a><br><b>Mega Phoenix</b> · 1991</td>
 </tr>
@@ -26,7 +26,7 @@ Inder & Dinamic arcade cores for **MiSTer**. · Cores arcade de **Inder & Dinami
 Two options:
 
 1. **Download and copy them yourself.** Copy the contents of [`_Arcade/`](_Arcade/) to the `_Arcade/` folder of your MiSTer SD card
-   (the `.rbf` goes to `_Arcade/cores/`). One `.rbf` runs all three games; each `.mra` selects one.
+   (the `.rbf` goes to `_Arcade/cores/`). One `.rbf` runs all four games; each `.mra` selects one.
 2. **Let the MiSTer Downloader do it.** Add the [jlrh-misterfpga-db](https://github.com/jlrh/jlrh-misterfpga-db)
    database to `downloader.ini` (root of the SD card) and run `Scripts → update`. It installs these cores **and the
    rest of jlrh's arcade cores** (Konami, Gaelco, Seibu, Cidelsa…), and keeps them all up to date.
@@ -49,7 +49,7 @@ Built on the GPLv3 **JTFRAME** framework. Independent project — **not** an off
 Dos opciones:
 
 1. **Descargarlos y copiarlos tú.** Copia el contenido de [`_Arcade/`](_Arcade/) a la carpeta `_Arcade/` de la SD de tu MiSTer
-   (el `.rbf` va a `_Arcade/cores/`). Un solo `.rbf` mueve los tres juegos; cada `.mra` elige uno.
+   (el `.rbf` va a `_Arcade/cores/`). Un solo `.rbf` mueve los cuatro juegos; cada `.mra` elige uno.
 2. **Que lo haga el MiSTer Downloader.** Añade la base de datos
    [jlrh-misterfpga-db](https://github.com/jlrh/jlrh-misterfpga-db) a `downloader.ini` (en la raíz de la SD) y ejecuta
    `Scripts → update`. Instala estos cores **y el resto de cores arcade de jlrh** (Konami, Gaelco, Seibu, Cidelsa…), y los
