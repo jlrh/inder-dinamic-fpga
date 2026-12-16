@@ -1,0 +1,81 @@
+megaphx:
+  - get:
+
+    - jtmegaphx_game.sv
+
+    - megaphx_main.v
+    - megaphx_addr_decode.v
+    - megaphx_68kdtack.v
+
+    - megaphx_ppi_pic_bridge.v
+
+    - megaphx_sndboard.v
+    - megaphx_z80ctc.v
+    - megaphx_pic16c54.v
+    - megaphx_dsw_shifter.v
+
+    - megaphx_inputs.v
+
+    - megaphx_diag.v
+
+    - megaphx_perfmon.v
+
+    - megaphx_tms_vram_adapter.sv
+    - megaphx_video_scanout.sv
+    - megaphx_video_line_buffer.sv
+    - megaphx_video_top.sv
+
+    - megaphx_vrow_map.sv
+
+    - megaphx_prog_cache.sv
+    - megaphx_ramdac.sv
+
+    - megaphx_vidsync.v
+
+    - megaphx_vclk_gen.sv
+    - megaphx_video_cdc_bridge.sv
+
+    - megaphx_video_clk.sdc
+
+    - fx68k.sv
+    - fx68kAlu.sv
+    - uaddrPla.sv
+
+    - tms34010_pkg.sv
+    - tms34010_system.sv
+    - tms34010_alu.sv
+    - tms34010_core.sv
+    - tms34010_decode.sv
+    - tms34010_divider.sv
+    - tms34010_int_ctrl.sv
+    - tms34010_pc.sv
+    - tms34010_regfile.sv
+    - tms34010_shifter.sv
+    - tms34010_status_reg.sv
+    - tms34010_cdc_mailbox.sv
+    - tms34010_emu_bridge.sv
+    - tms34010_local_bus_bridge.sv
+    - tms34010_screen_cdc.sv
+    - tms34010_sync_bit.sv
+    - tms34010_host_bus.sv
+    - tms34010_host_if.sv
+    - tms34010_io_regs.sv
+    - tms34010_bus_arbiter.sv
+    - tms34010_field_sequencer.sv
+    - tms34010_local_bus.sv
+    - tms34010_memory_fabric.sv
+    - tms34010_display_addr.sv
+    - tms34010_refresh.sv
+    - tms34010_video.sv
+    - tms34010_video_subsystem.sv
+
+jtframe:
+  - from: cpu
+    get:
+      - jtframe_z80.yaml
+
+  - from: ram
+    get:
+      - jtframe_ram.v
+      - jtframe_ram16.v
+      - jtframe_dual_ram.v

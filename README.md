@@ -8,8 +8,11 @@ Inder & Dinamic arcade cores for **MiSTer**. · Cores arcade de **Inder & Dinami
 
 <table>
 <tr>
+<td align="center" width="33%"><a href="DETAILS.md"><b>After the War</b></a> · 1991</td>
 <td align="center" width="33%"><a href="DETAILS.md#games"><img src="docs/screens/hamboy.png" alt="Hammer Boy"></a><br><b>Hammer Boy</b> · 1990</td>
 <td align="center" width="33%"><a href="DETAILS.md#games"><img src="docs/screens/megaphx.png" alt="Mega Phoenix"></a><br><b>Mega Phoenix</b> · 1991</td>
+</tr>
+<tr>
 <td align="center" width="33%"><a href="DETAILS.md#games"><img src="docs/screens/yoyospel.png" alt="YoYo Spell (prototype)"></a><br><b>YoYo Spell (prototype)</b> · 1992</td>
 </tr>
 </table>

@@ -114,3 +114,16 @@ cada ROM se carga en runtime, así que el `.rbf` no lleva ningún dato con copyr
 ## Licencia
 
 **GPLv3** (ver [`LICENSE`](LICENSE)) — obligado por la dependencia JTFRAME.
+
+<!-- omf_release:dependencias:ffmegaphx -->
+## Dependencias externas de `ffmegaphx`
+
+Este repositorio contiene **solo el código de los cores**. Para compilar `ffmegaphx`
+hacen falta estas piezas, que se distribuyen desde su propio origen:
+
+| Qué | De dónde | Dónde va |
+|---|---|---|
+| jtframe — framework de compilacion y modulos comunes (video, sdram, dwnld, ram, Z80/T80 via jtframe_z80.yaml) | [https://github.com/jotego/jtframe](https://github.com/jotego/jtframe) | `modules/jtframe` |
+| fx68k — MC68000 (CPU principal): fx68k.sv, fx68kAlu.sv, uaddrPla.sv | [https://github.com/jtfpga/fx68k](https://github.com/jtfpga/fx68k) | `modules/fx68k` |
+| TMS34010_sv — TMS34010 (MIT). Los tms34010_*.sv publicados en hdl/ son nuestra version modificada de este nucleo | [https://github.com/birdybro/TMS34010_sv](https://github.com/birdybro/TMS34010_sv) | `rtl/` |
+<!-- /omf_release:dependencias:ffmegaphx -->

@@ -1,0 +1,42 @@
+params:
+  - { name: VRAM_OFFSET, value: "22'h05_0000" }
+sdram:
+  banks:
+
+    - buses:
+      - name: main
+        addr_width: 18
+        data_width: 16
+
+    - buses:
+      - name: data
+        addr_width: 20
+        data_width: 16
+
+    - buses:
+
+      - name: vram
+        addr_width: 22
+        data_width: 16
+        rw: true
+        offset: VRAM_OFFSET
+
+        do_not_erase: true
+
+      - name: vram_scan
+        addr_width: 21
+        data_width: 16
+        offset: VRAM_OFFSET
+
+    - buses:
+      - name: smp
+        addr_width: 18
+        data_width: 8
+
+bram:
+
+  - name: zrom
+    addr_width: 13
+    data_width: 8
+    prom: true
+    simfile: {}

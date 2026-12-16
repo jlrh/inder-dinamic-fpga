@@ -1,0 +1,35 @@
+[global]
+author=["jlrodriguez"]
+
+[parse]
+sourcefile=[ "megaphx.cpp" ]
+machines=[ "megaphx", "hamboy", "yoyospel" ]
+
+rename = [
+    { setname="hamboy",   name="Hammer Boy (FF, Dinamic-Inder, 1990)" },
+    { setname="megaphx",  name="Mega Phoenix (FF, Dinamic-Inder, 1991)" },
+    { setname="yoyospel", name="YoYo Spell (prototype) (FF, Inder, 1992)" },
+]
+
+[dipsw]
+
+delete=[ { names=["Unused","Unknown"] } ]
+
+[header]
+
+info="Byte 0 bit 0: 1 = 4 bpp (hamboy), 0 = 8 bpp; bit 1: 1 = ocultar borde derecho (afterwar)"
+fill=0
+data=[ { setname="hamboy", offset=0, data="01" } ]
+
+[ROM]
+regions = [
+
+    { name="boot", width=16, reverse=true, no_offset=true },
+    { name="data",               start="JTFRAME_BA1_START", width=16, reverse=true, no_offset=true },
+    { name="inder_sb:user2",     start="JTFRAME_BA3_START", len=0x40000 },
+    { name="inder_sb:audiocpu",  start="JTFRAME_PROM_START", len=0x2000 },
+    { name="pic",  skip=true },
+    { name="pals", skip=true },
+]
+
+order = [ "boot", "data", "inder_sb:user2", "inder_sb:audiocpu" ]
